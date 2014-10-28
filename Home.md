@@ -1,3 +1,6 @@
 3drepo.io Wiki
 
-[Issue Workflow](Issues Workflow)
+General Practices
+-----------------
+
+[Issues Workflow](Issues Workflow)
