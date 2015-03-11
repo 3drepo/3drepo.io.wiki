@@ -15,10 +15,11 @@ For an example please see the config/config_sample.js file in the repository.
 
 **defaultFormat**: If no extension is specified to the REST API then we assume this format as default.
 
-**servers**: array of configurations for different services provided by server. These are under different subdomains or different hostnames.
+**servers**: array of configurations for different front end services that use the rest api. These are under different subdomains or different hostnames.
 * **hostname**: hostname under which the service runs
 * **http_port**: http port on which the service would run
 * **https_port**: https port on which the service would run
+* **template**: JADE template file to use for the service
 
 **logfile**: settings for logging
 *  **filname**: output name of the log file
