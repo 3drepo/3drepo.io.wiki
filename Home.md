@@ -2,4 +2,4 @@
 
 [Issues Workflow](Issues Workflow)
 
-[Configuration File]
+[Configuration File](Configuration File)
