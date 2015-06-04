@@ -25,6 +25,7 @@ For an example please see the config/config_sample.js file in the repository.
 *  **filname**: output name of the log file
 *  **console_level**: logging level to output to the console
 *  **file_level**: logging level to output to the log file
+*  **js_debug_level**: determine to use the full js, or the minified version (debug = full, otherwise minified)
 
 **db**: settings to connect to the mongo database
 *  **host**: host on which the mongodb runs
@@ -37,7 +38,3 @@ For an example please see the config/config_sample.js file in the repository.
 *  **cert**: filename of ssl encryption certificate
 *  **ca**: filename of certificate authority certificate (optional)
 
-**external**: settings for external resources
-*  **x3domjs**: x3dom javascript URL
-*  **x3domcss**: x3dom css URL
-*  **repouicss**: 3drepo.io CSS location
