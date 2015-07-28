@@ -15,6 +15,7 @@ If left out defaults to the protocol of the requesting service.
 **googleApikey**: key for accessing various Google APIs (optional)
 
 **cookieSecret** : Secret passphrase for cookies, can be anthing.
+
 **cookieParserSecret** : Another secret passphrase, can be anything.
 
 **vhost**: true/false - Set to true when the services should run under separate VHOST (if all ports are the same but the hostname as different, also includes an API server that runs under a directory). Set to false if you are running under different ports.
