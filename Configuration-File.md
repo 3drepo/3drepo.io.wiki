@@ -31,7 +31,7 @@ If left out defaults to the protocol of the requesting service.
 **js_debug_level**: determine to use the full js, or the minified version (debug = full, otherwise minified)
 
 **logfile**: settings for logging
-*  **filname**: output name of the log file
+*  **filename**: output name of the log file
 *  **console_level**: logging level to output to the console
 *  **file_level**: logging level to output to the log file
 
