@@ -4,6 +4,7 @@ Configuration descriptions
 For an example please see the config/config_sample.js file in the repository.
 
 * **host** : base hostname for subdirectory/subdomain configuration
+* **disableCache** : disable the stash functionality of the API sever
 **apiServer**: settings for the server to run with
 * **name**: set a directory or subdomain
 * **subdomain_or_subdir** *: use name as a subdomain or subdirectory (0 or 1)
