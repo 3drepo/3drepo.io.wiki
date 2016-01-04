@@ -33,8 +33,8 @@ If left out defaults to the protocol of the requesting service.
 
 **logfile**: settings for logging
 *  **filename**: output name of the log file
-*  **console_level**: logging level to output to the console
-*  **file_level**: logging level to output to the log file
+*  **console_level**: logging level (error, warn, info, debug, trace) to output to the console
+*  **file_level**: logging level (error, warn, info, debug, trace) to output to the log file
 
 **db**: settings to connect to the mongo database
 *  **host**: host on which the mongodb runs
