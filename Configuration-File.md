@@ -17,10 +17,10 @@ If left out defaults to the protocol of the requesting service.
 
 **google_api_key**: key for accessing various Google APIs (optional)
 
-**cookie_secret** : Secret passphrase for cookies, can be anthing.
-
-**cookie_parser_secret** : Another secret passphrase, can be anything.
-
+**cookie** 
+* **secret** : Secret passphrase for cookies, can be anthing.
+* **parser_secret** : Another secret passphrase, can be anything.
+* **maxAge** : Max age of the cookie in milliseconds
 **default_format**: If no extension is specified to the REST API then we assume this format as default.
 
 **servers**: array of configurations for different front end services that use the rest api. These are under different subdomains or different hostnames.
