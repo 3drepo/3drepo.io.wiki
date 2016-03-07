@@ -4,4 +4,4 @@
 
 [Configuration File](Configuration File)
 
-[UI testing checklist](UI testing checklist)
+[UI Testing Checklist](UI Testing Checklist)
