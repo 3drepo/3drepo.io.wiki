@@ -47,3 +47,12 @@ If left out defaults to the protocol of the requesting service.
 *  **cert**: filename of ssl encryption certificate
 *  **ca**: filename of certificate authority certificate (optional)
 
+**invoice_dir**: **(Optional)** directory for saving temporary pdf and html files for invoices
+
+**uploadSizeLimit**: **(Optional)** single upload file size limit
+
+**gaTrackId**: **(Optional)** google analytic tracking id
+
+**contact**:
+* **email**: email address for receiving  message from contact us box
+* **sales**: **(Optional)** email address for receiving invoice copies
