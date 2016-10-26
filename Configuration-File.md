@@ -56,3 +56,5 @@ If left out defaults to the protocol of the requesting service.
 **contact**:
 * **email**: email address for receiving  message from contact us box
 * **sales**: **(Optional)** email address for receiving invoice copies
+
+**bcf_dir**: directory for storing temporary bcf files
