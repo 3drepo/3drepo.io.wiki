@@ -1,4 +1,4 @@
-###General Practices
+### General Practices
 
 [Issues Workflow](Issues-Workflow)
 
