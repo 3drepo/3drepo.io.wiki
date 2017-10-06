@@ -49,7 +49,7 @@ If left out defaults to the protocol of the requesting service.
 *  **cert**: filename of ssl encryption certificate
 *  **ca**: filename of certificate authority certificate (optional)
 
-**customLogins** : Any custom login pages 
+**customLogins**: **(Optional)** Any custom login pages 
 * **loginMessage** : Message to display on the login page
 * **topLogo** : url to the top logo 
 * **backgroundImage** : URL to the background 
