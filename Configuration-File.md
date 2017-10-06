@@ -3,6 +3,7 @@ Configuration descriptions
 
 For an example please see the config/config_sample.js file in the repository.
 
+* **development** : Wether this is a local development environment. Flag to provide live reload for watching with gulp
 * **host** : base hostname for subdirectory/subdomain configuration
 * **disableCache** : disable the stash functionality of the API sever
 **apiServer**: settings for the server to run with
@@ -32,6 +33,7 @@ If left out defaults to the protocol of the requesting service.
 **js_debug_level**: determine to use the full js, or the minified version (debug = full, otherwise minified)
 
 **logfile**: settings for logging
+* **silent**: whether to log out to the console. true is silent, false is enabled.
 *  **filename**: output name of the log file
 *  **console_level**: logging level (error, warn, info, debug, trace) to output to the console
 *  **file_level**: logging level (error, warn, info, debug, trace) to output to the log file
@@ -46,6 +48,11 @@ If left out defaults to the protocol of the requesting service.
 *  **key**: filename of ssl encryption key
 *  **cert**: filename of ssl encryption certificate
 *  **ca**: filename of certificate authority certificate (optional)
+
+**customLogins** : Any custom login pages 
+* **loginMessage** : Message to display on the login page
+* **topLogo** : url to the top logo 
+* **backgroundImage** : URL to the background 
 
 **invoice_dir**: **(Optional)** directory for saving temporary pdf and html files for invoices
 
