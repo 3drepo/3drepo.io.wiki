@@ -3,7 +3,7 @@ Configuration descriptions
 
 For an example please see the config/config_sample.js file in the repository.
 
-* **development** : Wether this is a local development environment. Flag to provide live reload for watching with gulp
+* **development** : Whether this is a local development environment. Flag to provide live reload for watching with gulp
 * **host** : base hostname for subdirectory/subdomain configuration
 * **disableCache** : disable the stash functionality of the API sever
 **apiServer**: settings for the server to run with
