@@ -12,6 +12,7 @@ For an example please see the config/config_sample.js file in the repository.
 * **hostname**: hostname on which api server is running (overriding)
 * **http_port**: port to run the API http service on
 * **https_port**: port to run the API https service on
+* **HTTPSredirect**: whether HTTP requests should be redirected to HTTPS
 * **external_port**: set to the external port that the API broadcasts on (set to http_port or https_port)
 * **protocol**: **(Optional)** Override the protocol of the URL for inlined requests to the API server. 
 If left out defaults to the protocol of the requesting service.
