@@ -19,7 +19,7 @@ Information on linking issues together via commit messages, and closing issues c
 
 3. Then push the newly created branch to GitHub
 
-    `git push -u origin ISSUE_1
+    `git push -u origin ISSUE_1`
 
 # Updating branch
 
