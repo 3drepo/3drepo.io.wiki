@@ -1,9 +1,9 @@
 ### General Practices
 
-[Issues Workflow](Issues-Workflow)
-
 [Configuration File](Configuration-File)
+
+[Deploying API doc](Deploying-API-doc)
 
 [Front-end architecture](Front-end-architecture)
 
-[Deploying API doc](Deploying-API-doc)
+[Issues Workflow](Issues-Workflow)
