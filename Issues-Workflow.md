@@ -9,9 +9,9 @@ Information on linking issues together via commit messages, and closing issues c
 
 # Creating a Issue Branch
 
-1. First checkout master to branch off of
+1. First checkout staging to branch off of
 
-    `git checkout master`
+    `git checkout staging`
 
 2. Then create a branch with the name convention above
 
