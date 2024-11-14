@@ -46,6 +46,8 @@ There are three transforms involved in the display of the canvas: `View`, `Proje
 
 When a call to `createImageBitmap` completes & its contents are copied to the `canvas`, `Projection` and `dt` are updated to account for the transform of the new raster. If everything works as expected, the canvas content and transform are updated all within one frame, so the repositioning is invisible to the user. As `View` changes, `svgImage` continuously re-draws the canvas in an attempt to keep `dt` as small as possible.
 
+HTML transforms can be defined with rational numbers, whereas `createImageBitmap` can only be parameterised with integers. When zoomed in, it is common therefore for a unit in SVG space (and so, the quantisation of `Projection`) to be considerably larger than the device pixel unit. For this reason, `dt` is rarely ever actually identity.
+
 As rasterisation time is undefined, multiple calls to `createImageBitmap` may be in progress at once and complete in an undefined order. Calls to `createImageBitmap` are associated with an incrementing token, so only the latest update is applied to the canvas, and any others are ignored.
 
 Performing a rasterisation for every frame that `View` changes will be expensive, and most of those rasters will not be used, so updating of the canvas and transforms is managed by a re-entrant animation frame callback. Every time `View` changes, a timer is reset. Once the user stops updating `View` for a long enough period, a full rasterisation for the new `View` is performed.
@@ -116,6 +118,15 @@ For closest point tests, an equation is defined that describes the Euclidean dis
 
 For lines, which are simpler primitives, we can solve for the closest point or intersections analytically. The equations involving the Cubic Beziers are typically polynomials of high order (ninth-order, for the most complex test, which is the Curve-Curve intersection), which do not have analytical solutions. Therefore they are solved using a root finding algorithm based on [3,4,5].
 
+## Coordinates
+
+svgSnapHelper returns three possible points, the closest of the three types of point of interest. If multiple points are found within the search radius, the user snaps to them in order of priority (which is, Node > Intersection > Edge).
+
+Coordinates are searched, and returned, relative to the `viewBox`, defined in the header of the SVG. When snapping, the users cursor position is transformed from the position in the container into the native coordinate system of the SVG by the inverse of the 'View' transform. Similarly, to draw the snapping icon in the viewer container, snapping results must have the inverse transform applied.
+
+## Cursor
+
+Santiago to explain integration and how everything is drawn...
 
 [1] https://ieeexplore.ieee.org/document/582015
 
