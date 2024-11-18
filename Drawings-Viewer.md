@@ -18,9 +18,16 @@ For the `drawingViewerImage`, this is applied directly to the image tag holding 
 
 
 ## Interaction
+### Pan/Zoom
+The main react component that contains all the elements to render/pan/zoom the image is `Viewer2D` (_src\v5\ui\components\viewer\drawingViewer\viewer2D.component.tsx_ in the source code)
 
-Santiago to say how input is processed and turned into transforms.
+![Simplified react integration diagram](https://github.com/user-attachments/assets/11230b3d-b994-46d0-af6b-73ca82a73cb7)
 
+You can see in the diagram that there `Viewer2D` uses `CentredPanZoom` which in turn is an extension of `PanZoomHandler` (provides extra functionality to center the image easily and zoomin/zoomout as if the user zoomed by using the mousewheel in the center of the viewport).
+`PanZoomHandler` provides an abstract layer to manage the pan and zoom of either `DrawingViewerImage` or `SVGImage` so it's not necessary for these to manage pan/zoom by themselves. `PanZoomHandler` uses in turn an abstraction of these Image renderers in the form of the `ZoomableImage` interface. Via that interface `PanZoomHandler` suscribes to the browser events ('wheel','mousemove', 'mousedown','mouseup' and 'mouseleave'), calculates the transform necessary and set the transform to `ZoomableImage`. It also uses an internal inertia/animation engine to pan/zoom.
+
+### Reusability 
+`PanZoomHandler`, `CentredPanZoom`,`PannableSVG` and ZoomableImage are written in vanilla JS so they could be extracted to use in a different context than react.
 
 ## SVG Rendering
 
