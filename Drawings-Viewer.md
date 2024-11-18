@@ -127,8 +127,8 @@ Coordinates are searched, and returned, relative to the `viewBox`, defined in th
 ## Integration with react
 The main react component that contains all the elements to render/pan/zoom the image is `Viewer2D` (_src\v5\ui\components\viewer\drawingViewer\viewer2D.component.tsx_ in the source code)
 
+![Simplified react integration diagram](https://github.com/user-attachments/assets/a3f83248-c04a-41e6-a4b2-f6080401a5b9)
 
-![reactsvgrendererintegration](https://github.com/user-attachments/assets/613370b1-2b0a-470d-bab7-b502d9a24d58)
 
 
 [1] https://ieeexplore.ieee.org/document/582015
