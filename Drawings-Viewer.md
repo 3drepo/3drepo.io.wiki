@@ -124,9 +124,12 @@ svgSnapHelper returns three possible points, the closest of the three types of p
 
 Coordinates are searched, and returned, relative to the `viewBox`, defined in the header of the SVG. When snapping, the users cursor position is transformed from the position in the container into the native coordinate system of the SVG by the inverse of the 'View' transform. Similarly, to draw the snapping icon in the viewer container, snapping results must have the inverse transform applied.
 
-## Cursor
+## Integration with react
+The main react component that contains all the elements to render/pan/zoom the image is `Viewer2D` (_src\v5\ui\components\viewer\drawingViewer\viewer2D.component.tsx_ in the source code)
 
-Santiago to explain integration and how everything is drawn...
+![2dviewer simplified diagram](https://github.com/user-attachments/assets/fa83f46e-aae7-4c9b-adaa-cd27b89b5e33)
+
+
 
 [1] https://ieeexplore.ieee.org/document/582015
 
