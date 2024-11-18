@@ -27,7 +27,7 @@ You can see in the diagram that there `Viewer2D` uses `CentredPanZoom` which in 
 `PanZoomHandler` provides an abstract layer to manage the pan and zoom of either `DrawingViewerImage` or `SVGImage` so it's not necessary for these to manage pan/zoom by themselves. `PanZoomHandler` uses in turn an abstraction of these Image renderers in the form of the `ZoomableImage` interface. Via that interface `PanZoomHandler` suscribes to the browser events (_'wheel', 'mousemove', 'mousedown','mouseup_' and _'mouseleave'_), calculates the transform necessary and set the transform to `ZoomableImage`. It also uses an internal inertia/animation engine to pan/zoom.
 
 ### Reusability 
-`PanZoomHandler`, `CentredPanZoom`,`PannableSVG` and ZoomableImage are written in vanilla JS so they could be extracted to use in a different context than react.
+`PanZoomHandler`, `CentredPanZoom`,`PannableSVG` and `ZoomableImage` are written in vanilla JS so they could be extracted to use in a different context than react.
 
 ## SVG Rendering
 
