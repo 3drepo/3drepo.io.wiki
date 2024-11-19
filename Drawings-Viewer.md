@@ -1,6 +1,7 @@
 # Drawing
 
-Drawings are displayed using the `viewer2D` React component. 
+Drawings are displayed using the `viewer2D` React component.
+
 
 ## Supported Image Formats
 
@@ -52,6 +53,10 @@ There are three transforms involved in the display of the canvas: `View`, `Proje
 * `dt` is the difference between `View` and `Projection`; this is what is applied to the canvas in the DOM so that what appears in the container is the original image with the desired `View`.
 
 When a call to `createImageBitmap` completes & its contents are copied to the `canvas`, `Projection` and `dt` are updated to account for the transform of the new raster. If everything works as expected, the canvas content and transform are updated all within one frame, so the repositioning is invisible to the user. As `View` changes, `svgImage` continuously re-draws the canvas in an attempt to keep `dt` as small as possible.
+
+This process is illustrated in the figure below.
+
+![drawings viewer diagram](https://github.com/user-attachments/assets/f15e4a8d-1b5d-4201-9375-bf339297e5b0)
 
 HTML transforms can be defined with rational numbers, whereas `createImageBitmap` can only be parameterised with integers. When zoomed in, it is common therefore for a unit in SVG space (and so, the quantisation of `Projection`) to be considerably larger than the device pixel unit. For this reason, `dt` is rarely ever actually identity.
 
