@@ -102,6 +102,10 @@ Lines and Curves are the two basic primitives that the svgSnapHelper works with.
 
 The RTree structure allows the search to take place in real-time by quickly filtering primitives that cannot be candidates for points of interest. The RTree is constructed by RTreeBuilder. This class uses the STR (Sort Tile Recursive) method. The STR method is based on subdividing one axis at a time, an approach not dissimilar to a kd-tree, except each axis is divided into multiple bins in each iteration. Trees are constructed with effective spatialisation in 2D, without needing an explicit representation of 2D shapes or location [1,2].
 
+![image](https://github.com/user-attachments/assets/eba9e5ad-8408-42d8-99a8-9807982b6686)
+
+(Above) RTree constructed using STR. Even though the RTRee is a BVH structure, the construction methods results in highly efficient spatialisation. In the svgSnapHandler the primitives are themselves 2d bounds, not points, but the quality is identical. (c) Wikimedia Commons.
+
 ### Broadphase
 
 To perform a snap, a TraversalContext is created with a search point and radius. The tree is traversed, depth first. The search point is tested against each a bounds formed by the Minkowski sum of the node and the search radius, which is a very quick operation. Once the traversal is complete, the context object is left with a set of Line and Curve primitives that hold potential points of interest.
