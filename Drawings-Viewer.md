@@ -144,10 +144,12 @@ svgSnapHelper returns three possible points, the closest of the three types of p
 
 Coordinates are searched, and returned, relative to the `viewBox`, defined in the header of the SVG. When snapping, the users cursor position is transformed from the position in the container into the native coordinate system of the SVG by the inverse of the 'View' transform. Similarly, to draw the snapping icon in the viewer container, snapping results must have the inverse transform applied.
 
-## Integration with react
-The main react component that contains all the elements to render/pan/zoom the image is `Viewer2D` (_src\v5\ui\components\viewer\drawingViewer\viewer2D.component.tsx_ in the source code)
+## Snapping integration with react & cursor
+In `Viewer2D` there's a 2d layer (`ViewerLayer2D`) that sits on top of the SVG Renderer component to show widgets like the camera and pins. This is to separate this functionality from the whatever component is in charge of just rendering the image. It takes in consideration the pan and zoom. It's also being used to show the snapping cursor. 
+![Snapping Integration React](https://github.com/user-attachments/assets/cd5d85c8-b4e3-4e44-82a5-e1b8a1362b22)
 
-![Simplified react integration diagram](https://github.com/user-attachments/assets/a3f83248-c04a-41e6-a4b2-f6080401a5b9)
+In case of the snapping, `ViewerLayer2D` subscribes the mouse events from the browser and if snapping is activated (the internal state snapping) it uses `SVGSnapHelper` to determined if some snapping has ocurred, sets the value (snapped or not) to `DrawingViewerService`. There's a hook for consuming that value called `useMousePosition`.
+To represent what type of snapping had happened and in which position, `SnapCursor` changes the icon to the appropiate one and using `useMousePosition` gets positioned in the right place. 
 
 
 
