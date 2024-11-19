@@ -7,6 +7,10 @@ Drawings are displayed using the `viewer2D` React component.
 
 The component supports raster and vector images. Examples of raster images include JPGs and PNGs. Examples of vector images include SVGs and PDFs, as well as formats such as DWGs and DXFs. The `viewer2D` component in turn uses the `drawingViewerImage` or `svgImage` components, depending on whether the image to be displayed is a raster or vector image, respectively. It is expected that users will almost always be using vector drawings.
 
+![image](https://github.com/user-attachments/assets/bb3d9b76-f79d-4376-8329-783d0b18af74)
+
+(Above) The 2D viewer side-by-side with the 3D viewer. Though the 2D viewer does not need the 3D viewer to operate, it is only ever used in the context of the 3D view.
+
 ## Pre-processing
 
 All vector drawings uploaded by the user are delivered to the frontend as SVGs. Currently DWGs and PDFs are supported. These are processed into SVGs once, on upload, by bouncer or Inkscape, and the SVG export stored in the database.
