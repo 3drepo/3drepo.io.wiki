@@ -5,7 +5,7 @@ Drawings are displayed using the `viewer2D` React component.
 
 ## Supported Image Formats
 
-The component supports raster and vector images. Examples of raster images include JPGs and PNGs. Examples of vector images include SVGs and PDFs, as well as formats such as DWGs and DXFs. The `viewer2D` component in turn uses the `drawingViewerImage` or `svgImage` components, depending on whether the image to be displayed is a raster or vector image, respectively. It is expected that users will almost always be using vector drawings.
+The component supports vector images(svg). Raster images can be supported by embedding it into a SVG. Support of PDFs and DWG/DXF are done via a preprocessing pipeline. The `viewer2D` component in turn uses the `drawingViewerImage` or `svgImage` components, depending on whether the image to be displayed is a raster or vector image, respectively. It is expected that users will almost always be using vector drawings.
 
 ![image](https://github.com/user-attachments/assets/bb3d9b76-f79d-4376-8329-783d0b18af74)
 
@@ -13,7 +13,8 @@ The component supports raster and vector images. Examples of raster images inclu
 
 ## Pre-processing
 
-All vector drawings uploaded by the user are delivered to the frontend as SVGs. Currently DWGs and PDFs are supported. These are processed into SVGs once, on upload, by bouncer or Inkscape, and the SVG export stored in the database.
+3D Repo service does not take in the SVG that is being rendered. This is supported through the drawing upload feature, where DWGs/PDFs are supported. They are proceessed by the Bouncer Pods to delivery an output as SVG, stored inside the fileshare.
+
 
 ## Transforms
 
