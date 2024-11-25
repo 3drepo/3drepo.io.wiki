@@ -1,1 +1,0 @@
-See https://github.com/3drepo/3D-Repo-Product-Team/wiki/Drawings-Viewer
