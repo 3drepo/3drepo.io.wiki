@@ -40,7 +40,7 @@ A list of operators can be included in the query string. The operators are displ
 ## Property Value
 The property value defies what is the expected value for each filter.
 
-As shown in the table above some operators allow multiple values. Multiple values they should be delimited by a comma. In the event of a value containing a comma, it should be wrapped around by double quotes, for e.g.
+As shown in the table above some operators allow multiple values. Multiple values they should be delimited by a comma without any spaces before or after. In the event of a value containing a comma, it should be wrapped around by double quotes, for e.g.
 
 `description::ss::"one, two, three",safety,rails`
 
