@@ -39,3 +39,17 @@ A list of operators can be included in the query string. The operators are displ
 
 ## Property Value
 The property value defies what is the expected value for each filter.
+
+As shown in the table above some operators allow multiple values. Multiple values they should be delimited by a comma. In the event of a value containing a comma, it should be wrapped around by double quotes, for e.g.
+
+`description::ss::"one, two, three",safety,rails`
+
+Denotes that the description should contain `one, two, tree` or`safety` or `rails`
+
+## Query examples
+
+`/v5/teamspaces/ts1/projects/9ce5ef67-5b8a-47e7-9e09-42b67c3f6191/containers/cf69174e-3816-4f06-bc7d-cc435058224a/tickets?query='Status::eq::Open,Closed&Custom Clash template:txtProp::ss::one'`
+
+`/v5/teamspaces/ts1/projects/9ce5ef67-5b8a-47e7-9e09-42b67c3f6191/containers/cf69174e-3816-4f06-bc7d-cc435058224a/tickets?query='height::rng::[1,10],[20,30]`
+
+`/v5/teamspaces/ts1/projects/9ce5ef67-5b8a-47e7-9e09-42b67c3f6191/containers/cf69174e-3816-4f06-bc7d-cc435058224a/tickets?query='$ticketTitle::ss::A,1&txtProp::ex`
