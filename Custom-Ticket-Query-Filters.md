@@ -14,6 +14,7 @@ The query string should be wrapped around single quotes (') and consists of a li
 The property name defies which property the filter is refering to. It can refer to a normal ticket property, a property that is inside a module or a special property. 
 
 * Normal Property
+
 A ticket property that is not included in any module. Query example: query='description::eq::Safety'
 
 * Module Property
