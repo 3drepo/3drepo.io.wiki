@@ -8,17 +8,17 @@ The string is the value part of a param named 'query' that is provided using the
 `ie. /teamspaces/{teamspace}/projects/{project}/{type}/{model}/tickets?query="query string value"`
 
 
-The query string should be wrapped around single quotes (') and consists of a list of query params separated by '&'. Each query param consists of three parts: the property name, the operator and the value. The parts are separated by '::'.
+The query string should be wrapped around single quotes and consists of a list of query params separated by `&`. Each query param consists of three parts: the property name, the operator and the value. The parts are separated by `::`.
 
 ## Property Name
 
 The property name defies which property the filter is refering to. It can refer to a normal ticket property, a property that is inside a module or a special property. 
 
-* **Normal Property:** A ticket property that is not included in any module. Query example: query='description::eq::Safety'
+* **Normal Property:** A ticket property that is not included in any module. Query example: `query='description::eq::Safety'`
 
-* **Module Property:** A ticket property that is included in a module. To include a module property you have to provide the module name and then the property name separated by ':'. Query example: query='safetibase:LevelOfRisk::eq::high'
+* **Module Property:** A ticket property that is included in a module. To include a module property you have to provide the module name and then the property name separated by `:`. Query example: `query='safetibase:LevelOfRisk::eq::high'`
 
-* **Special Property:** One of the following: ticketTitle, ticketCode (template code and ticket number separated by ':'), template (template code). A special property should always start with '$' to distinguish it from a normal property. Query example: query='$ticketCode::eq::ABC:1'
+* **Special Property:** One of the following: `ticketTitle`, `ticketCode` (template code and ticket number separated by `:`), `template` (template code). A special property should always start with `$` to distinguish it from a normal property. Query example: `query='$ticketCode::eq::ABC:1'`
 
 ## Operators
 
