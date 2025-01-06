@@ -20,7 +20,7 @@ The property name defies which property the filter is refering to. It can refer 
 
 * **Special Property:** One of the following: `ticketTitle`, `ticketCode` (template code and ticket number separated by `:`), `template` (template code). A special property should always start with `$` to distinguish it from a normal property. Query example: `query='$ticketCode::eq::ABC:1'`
 
-## Operators
+## Operator
 
 A list of operators can be included in the query string. The operators are displayed below:
 
@@ -36,3 +36,6 @@ A list of operators can be included in the query string. The operators are displ
 | Not in Range | The property value is not within the range | number, date | `nrng` | yes | `cost::rng:[0,100]` |
 | Greater or equal to | The property value is greater or equal to the provided number | number, date | `gte` | no |  `cost::gte:10` |
 | Lesser or equal to | The property value is less than or equal to the provided number | number, date | `lte` | no | `cost::lte:10` |
+
+## Property Value
+The property value defies what is the expected value for each filter.
