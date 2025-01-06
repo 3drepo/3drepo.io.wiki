@@ -1,9 +1,11 @@
 Custom Ticket Query Filters
 --------------------------
 
-A query string can defies which tickets will be returned from GetTicketList endpoint (https://www.3drepo.io/docs/#/Tickets/GetTicketList). The string is the value part of a param named 'query' that is provided using the query part of the endpoint
+A query string can defies which tickets will be returned from GetTicketList endpoint (https://www.3drepo.io/docs/#/Tickets/GetTicketList). 
 
-ie. /teamspaces/{teamspace}/projects/{project}/{type}/{model}/tickets?query=<query string value> 
+The string is the value part of a param named 'query' that is provided using the query part of the endpoint
+
+ie. /teamspaces/{teamspace}/projects/{project}/{type}/{model}/tickets?query="<query string value>"
 
 The query string should be wrapped around single quotes (') and consists of a list of query params separated by '&'. Each query param consists of three parts: the property name, the operator and the value. The parts are separated by '::'.
 
