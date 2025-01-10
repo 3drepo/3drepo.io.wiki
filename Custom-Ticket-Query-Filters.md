@@ -8,7 +8,7 @@ The string is the value part of a param named 'query' that is provided using the
 `ie. /teamspaces/{teamspace}/projects/{project}/{type}/{model}/tickets?query="query string value"`
 
 
-The query string should be wrapped around single quotes and consists of a list of query params separated by `&`. Each query param consists of three parts: the property name, the operator and the value. The parts are separated by `::`.
+The query string should be wrapped around single quotes and consists of a list of query params separated by `&&`. Each query param consists of three parts: the property name, the operator and the value. The parts are separated by `::`.
 
 ## Property Name
 
@@ -48,8 +48,8 @@ Denotes that the description should contain `one, two, tree` or`safety` or `rail
 
 ## Query examples
 
-`/v5/teamspaces/ts1/projects/9ce5ef67-5b8a-47e7-9e09-42b67c3f6191/containers/cf69174e-3816-4f06-bc7d-cc435058224a/tickets?query='Status::eq::Open,Closed&Custom Clash template:txtProp::ss::one'`
+`/v5/teamspaces/ts1/projects/9ce5ef67-5b8a-47e7-9e09-42b67c3f6191/containers/cf69174e-3816-4f06-bc7d-cc435058224a/tickets?query='Status::eq::Open,Closed&&Custom Clash template:txtProp::ss::one'`
 
 `/v5/teamspaces/ts1/projects/9ce5ef67-5b8a-47e7-9e09-42b67c3f6191/containers/cf69174e-3816-4f06-bc7d-cc435058224a/tickets?query='height::rng::[1,10],[20,30]`
 
-`/v5/teamspaces/ts1/projects/9ce5ef67-5b8a-47e7-9e09-42b67c3f6191/containers/cf69174e-3816-4f06-bc7d-cc435058224a/tickets?query='$ticketTitle::ss::A,1&txtProp::ex`
+`/v5/teamspaces/ts1/projects/9ce5ef67-5b8a-47e7-9e09-42b67c3f6191/containers/cf69174e-3816-4f06-bc7d-cc435058224a/tickets?query='$ticketTitle::ss::A,1&&txtProp::ex`
