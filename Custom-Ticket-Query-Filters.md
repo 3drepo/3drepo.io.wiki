@@ -16,6 +16,15 @@ Thses parts should be delimited by `::`
 ### URL Encoding
 The query string should be URL encoded as per standard practice. For readability, this guide will display the query string decoded.
 
+e.g. the following query:
+````
+tickets?query='Status::eq::Open,Closed&&Custom Clash template:txtProp::ss::one'
+````
+Should be sent as follows:
+````
+tickets?query=%27Status%3A%3Aeq%3A%3AOpen%2CClosed%26%26Custom%20Clash%20template%3AtxtProp%3A%3Ass%3A%3Aone%27
+````
+
 ## Properties
 
 The property name specifies which property the filter is refering to. They can be any one of the following:
