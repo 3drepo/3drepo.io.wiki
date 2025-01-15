@@ -13,7 +13,7 @@ The query string should be wrapped around single quotes and consists of a list o
 
 Thses parts should be delimited by `::`
 
-## URL Encoding
+### URL Encoding
 The query string should be URL encoded as per standard practice. For readability, this guide will display the query string decoded.
 
 ## Properties
