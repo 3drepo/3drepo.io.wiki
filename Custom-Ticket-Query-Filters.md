@@ -59,8 +59,24 @@ Denotes that the description should contain `one, two, tree` or`safety` or `rail
 
 ## Query examples
 
-`/v5/teamspaces/ts1/projects/9ce5ef67-5b8a-47e7-9e09-42b67c3f6191/containers/cf69174e-3816-4f06-bc7d-cc435058224a/tickets?query='Status::eq::Open,Closed&&Custom Clash template:txtProp::ss::one'`
+The following query will select tickets that satisfies ALL of the following conditions:
+- `Status` is either `Open` or `Closed`
+- `txtProp` within `Custom Clash template` contains the term `one`
 
-`/v5/teamspaces/ts1/projects/9ce5ef67-5b8a-47e7-9e09-42b67c3f6191/containers/cf69174e-3816-4f06-bc7d-cc435058224a/tickets?query='height::rng::[1,10],[20,30]`
+````
+?query='Status::eq::Open,Closed&&Custom Clash template:txtProp::ss::one'
+````
 
-`/v5/teamspaces/ts1/projects/9ce5ef67-5b8a-47e7-9e09-42b67c3f6191/containers/cf69174e-3816-4f06-bc7d-cc435058224a/tickets?query='$ticketTitle::ss::A,1&&txtProp::ex`
+The following query will select tickets that has a `height` range between 1-10, and 20-30.
+
+````
+?query='height::rng::[1,10],[20,30]
+````
+
+The following query will select tickets that satisfies ALL of the following conditions:
+- The title of the ticket contains the term `A` or `1`
+- `txtProp` is not empty
+
+````
+?query='$ticketTitle::ss::A,1&&txtProp::ex
+````
