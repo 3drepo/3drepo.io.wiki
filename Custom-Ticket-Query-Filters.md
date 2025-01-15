@@ -26,6 +26,13 @@ The property name specifies which property the filter is refering to. They can b
   2. `$ticketCode` - The ticket code (e.g. `CSH:1`)
   3. `$template` - The template the ticket is based on, represented by its ticket code.
 
+### Unsupported property type
+The following property types cannot be filtered:
+- `view`
+- `image`
+- `imageList`
+- `position`
+
 ## Operators
 
 A list of operators can be included in the query string. The operators are displayed below:
