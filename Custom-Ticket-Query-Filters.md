@@ -1,5 +1,3 @@
-# Custom Ticket Query Filters
-
 A query string,`query`, can be added to define a query based filter for GetTicketList endpoint (https://www.3drepo.io/docs/#/Tickets/GetTicketList). 
 
 i.e.:
