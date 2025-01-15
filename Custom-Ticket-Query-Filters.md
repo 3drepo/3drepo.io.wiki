@@ -1,26 +1,32 @@
-Custom Ticket Query Filters
---------------------------
+# Custom Ticket Query Filters
 
-A query string can be added to define a query based filter for GetTicketList endpoint (https://www.3drepo.io/docs/#/Tickets/GetTicketList). 
+A query string,`query`, can be added to define a query based filter for GetTicketList endpoint (https://www.3drepo.io/docs/#/Tickets/GetTicketList). 
 
-The string is the value part of a param named 'query' that is provided using the query part of the endpoint.
+i.e.:
+````
+/teamspaces/{teamspace}/projects/{project}/{type}/{model}/tickets?query='query string value'
+````
 
-`ie. /teamspaces/{teamspace}/projects/{project}/{type}/{model}/tickets?query="query string value"`
+The query string should be wrapped around single quotes and consists of a list of query params separated by `&&`. Each query param consists of at least 2 parts: 
 
+1. Property
+2. The operator
+3. (If required by the operator) the values
 
-The query string should be wrapped around single quotes and consists of a list of query params separated by `&&`. Each query param consists of three parts: the property name, the operator and the value. The parts are separated by `::`.
+Thses parts should be delimited by `::`
 
-## Property Name
+## Properties
 
-The property name defies which property the filter is refering to. It can refer to a normal ticket property, a property that is inside a module or a special property. 
+The property name specifies which property the filter is refering to. They can be any one of the following:
 
-* **Normal Property:** A ticket property that is not included in any module. Query example: `query='description::eq::Safety'`
+- **A member of the base property**: A property that can be found within the `properties` field within a ticket (e.g. `Description`, `status`)
+- **A member of a module property**: A property that resides within a module. The module and its property should be delimited by a `:` (e.g. `safetibase::Location`)
+- **Special field**: Additional fields that are not part of the standard ticket properties are denoted by a prefix `$`. The following fields are supported:
+  1. `$ticketTitle` - The title of the ticket
+  2. `$ticketCode` - The ticket code (e.g. `CSH:1`)
+  3. `$template` - The template the ticket is based on, represented by its ticket code.
 
-* **Module Property:** A ticket property that is included in a module. To include a module property you have to provide the module name and then the property name separated by `:`. Query example: `query='safetibase:LevelOfRisk::eq::high'`
-
-* **Special Property:** One of the following: `ticketTitle`, `ticketCode` (template code and ticket number separated by `:`), `template` (template code). A special property should always start with `$` to distinguish it from a normal property. Query example: `query='$ticketCode::eq::ABC:1'`
-
-## Operator
+## Operators
 
 A list of operators can be included in the query string. The operators are displayed below:
 
