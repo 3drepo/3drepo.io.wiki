@@ -18,11 +18,11 @@ The query string should be URL encoded as per standard practice. For readability
 
 e.g. the following query:
 ````
-tickets?query='Status::eq::Open,Closed&&Custom Clash template:txtProp::ss::one'
+tickets?query='Status::is::Open,Closed&&Custom Clash template:txtProp::ss::one'
 ````
 Should be sent as follows:
 ````
-tickets?query=%27Status%3A%3Aeq%3A%3AOpen%2CClosed%26%26Custom%20Clash%20template%3AtxtProp%3A%3Ass%3A%3Aone%27
+tickets?query=%27Status%3A%3Ais%3A%3AOpen%2CClosed%26%26Custom%20Clash%20template%3AtxtProp%3A%3Ass%3A%3Aone%27
 ````
 
 ## Properties
@@ -51,8 +51,10 @@ A list of operators can be included in the query string. The operators are displ
 |--------|--------|--------|--------|--------|--------|
 | Exists | The property has a value | all | `ex` | N/A | `assignees::ex` |
 | Not Exists | The property does not have a value | all | `nex` | N/A | `assignees::nex` |
-| Equals | The property value matches the provided value(s) | all | `eq` | yes | `assignees::eq::janeDoe` |
-| Not equals | The property value does not match the provided value(s) | all | `neq` | yes | `assignees::neq::janeDoe` |
+| Is | The property value matches the provided value(s) | string | `is` | yes | `assignees::is::janeDoe` |
+| Not Is | The property value does not match the provided value(s) | string | `nis` | yes | `assignees::nis::janeDoe` |
+| Equals | The property value equals the provided value(s) | number, boolean | `is` | yes | `width::eq::500` |
+| Not Equals | The property value does not equal the provided value(s) | number, boolean | `nis` | yes | `width::neq::500` |
 | Contains | The property value contains the provided value(s) | text, longText | `ss` | yes | `description::ss::safety` |
 | Not Contains | The property value does not contain the provided value(s) | text, longText | `nss` | yes | `description::nss::safety` |
 | Range | The property value is within the range | number, date | `rng` | yes | `cost::rng:[0,100]` |
@@ -76,7 +78,7 @@ The following query will select tickets that satisfies ALL of the following cond
 - `txtProp` within `Custom Clash template` contains the term `one`
 
 ````
-?query='Status::eq::Open,Closed&&Custom Clash template:txtProp::ss::one'
+?query='Status::is::Open,Closed&&Custom Clash template:txtProp::ss::one'
 ````
 
 The following query will select tickets that has a `height` range between 1-10, and 20-30.
