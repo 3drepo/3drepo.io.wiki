@@ -53,8 +53,8 @@ A list of operators can be included in the query string. The operators are displ
 | Not Exists | The property does not have a value | all | `nex` | N/A | `assignees::nex` |
 | Is | The property value matches the provided value(s) | string | `is` | yes | `assignees::is::janeDoe` |
 | Not Is | The property value does not match the provided value(s) | string | `nis` | yes | `assignees::nis::janeDoe` |
-| Equals | The property value equals the provided value(s) | number, boolean | `is` | yes | `width::eq::500` |
-| Not Equals | The property value does not equal the provided value(s) | number, boolean | `nis` | yes | `width::neq::500` |
+| Equals | The property value equals the provided value(s) | number, boolean | `eq` | yes | `width::eq::500` |
+| Not Equals | The property value does not equal the provided value(s) | number, boolean | `neq` | yes | `width::neq::500` |
 | Contains | The property value contains the provided value(s) | text, longText | `ss` | yes | `description::ss::safety` |
 | Not Contains | The property value does not contain the provided value(s) | text, longText | `nss` | yes | `description::nss::safety` |
 | Range | The property value is within the range | number, date | `rng` | yes | `cost::rng:[0,100]` |
