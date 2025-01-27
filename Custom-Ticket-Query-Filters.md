@@ -32,7 +32,7 @@ The property name specifies which property the filter is refering to. They can b
 - **A member of the base property**: A property that can be found within the `properties` field within a ticket (e.g. `Description`, `status`)
 - **A member of a module property**: A property that resides within a module. The module and its property should be delimited by a `:` (e.g. `safetibase::Location`)
 - **Special field**: Additional fields that are not part of the standard ticket properties are denoted by a prefix `$`. The following fields are supported:
-  1. `$ticketTitle` - The title of the ticket
+  1. `$title` - The title of the ticket
   2. `$ticketCode` - The ticket code (e.g. `CSH:1`)
   3. `$template` - The template the ticket is based on, represented by its ticket code.
 
@@ -92,5 +92,5 @@ The following query will select tickets that satisfies ALL of the following cond
 - `txtProp` is not empty
 
 ````
-?query='$ticketTitle::ss::A,1&&txtProp::ex
+?query='$title::ss::A,1&&txtProp::ex
 ````
